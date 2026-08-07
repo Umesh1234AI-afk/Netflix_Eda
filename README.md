@@ -237,7 +237,7 @@ The dataset contains information about:
 
 # 👨‍💻 Author
 
-**Mohit Boura**
+**Umesh Chandra**
 
 **Aspiring Data Analyst**
 
@@ -251,7 +251,7 @@ The dataset contains information about:
 - Matplotlib
 - Seaborn
 
-**GitHub:** https://github.com/mohitboura342-ui
+**GitHub:** https://umesh1234ai-afk.github.io/portfolio-Umesh/
 
 ---
 
